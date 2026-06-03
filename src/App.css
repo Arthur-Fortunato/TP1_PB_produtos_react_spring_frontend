@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e9eef5;
+}
+
+.pagina {
+  display: flex;
+  min-height: 100vh;
+}
+
+.menu-lateral {
+  width: 220px;
+  background: #1d3557;
+  color: white;
+  padding: 30px 20px;
+}
+
+.menu-lateral h2 {
+  margin: 0;
+  font-size: 34px;
+}
+
+.menu-lateral p {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.menu-lateral span {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #c9d6e3;
+}
+
+.conteudo {
+  flex: 1;
+  padding: 30px;
+}
+
+.topo {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.card-formulario {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+.botoes {
+  margin-top: 10px;
+}
+
+button {
+  border: none;
+  padding: 9px 13px;
+  background: #457b9d;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.cancelar {
+  background: #777;
+}
+
+.lista {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.grade-produtos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.produto-card {
+  width: 180px;
+  background: #f8f9fa;
+  border-left: 5px solid #457b9d;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.produto-id {
+  font-size: 12px;
+  color: #777;
+}
+
+.produto-card h4 {
+  margin: 10px 0;
+}
+
+.produto-card p {
+  font-weight: bold;
+}
+
+.excluir {
+  background: #c0392b;
+}
+
+.vazio {
+  color: #777;
+}
